@@ -1,0 +1,128 @@
+<html>
+    <head>
+        <style>
+            .tg{
+                background-color: violet;
+                border-style: double;
+                border-width: 10px;
+                border-color: grey;
+            }
+            .tg:hover{
+                background-color: red;
+                color:white;
+                border-color:yellow;
+                border-radius:%50;
+                transition: all 1s;
+            }
+            td:active{
+                font:14pt tahoma;
+                color:blue;
+                background-color: aquamarine;
+                border:10px dotted peru;
+                border-radius: 10px 20px 30px 40px;
+                cursor:pointer;
+            }
+
+
+        </style>
+
+
+
+
+    </head>
+        <body>
+            <h1 style="color: red;text-align: center;">Tablolar</h1>
+            
+            <table border="15px"; width="900" height="600" align="center" 
+            cellpadding="10px" cellspacing="12px" style="color: aqua;"
+            rules="cols">
+                <colgroup>
+                    <col span="1" style="background-color: violet;">
+                    <col span="1" style="background-color: greenyellow;">
+                </colgroup>
+        <thead>Kişisel Bilgiler Tablosu</thead>
+            <caption>KBT</caption>
+            <tr>
+                <td>İsimler</td>
+                <th>Bölümler</th>
+                <th>Okul</th>
+
+            </tr>  
+            
+                <tr>
+                    <td align="center">Hüseyinali TÜRKELİ</td>
+                    <td valign="top" background="./asd.jpg">Bilgisayar Teknolojileri</td>
+                </tr>   
+                        <tr bgcolor="RGB(150,175,200)">
+                            <td>Erhan Polat</td>
+                            <td height="100">Ağ Teknolojisi</td>
+                        </tr>
+                <tr>
+                        <td>Kemal Sunal</td>
+                        <td bgcolor="eeDDFF">Tiyatro Bölümü</td>
+                        <td width="500" align="right" valign="bottom">Yeşilçam Üniversitesi</td>
+
+                </tr>
+            
+            
+            
+            </table>
+            <h2>Sütun Birleştirme</h2>
+            <table border="2" cellpading="15" align="center" widht="400" height="400">
+                <tr>    
+                <td>A</td><td colspan="2" align="center">C</td><td>D</td>
+                </tr>
+                <tr>
+                <td>E</td><td colspan="9999999999999999" align="center">H</td>
+                </tr>
+                <tr><td colspan="4" align="center">J</td>
+                </tr>
+                <tr><td>N</td><td>O</td><td>P</td><td>R</td>
+                </tr>
+            </table>
+      <h3>Satır Birleştirme</h3>
+            <table border="2" cellpading="15" align="center" widht="400" height="400">
+                <tr>    
+                <td rowspan="3">A</td><td rowspan="2" align="center">B</td><td>C</td><td rowspan="4">R</td>
+                </tr>
+                <tr>
+                <td>E</td>
+                </tr>
+                <tr><td>J</td><td>K</td>
+                </tr>
+                <tr><td>N</td><td>O</td><td>P</td>
+                </tr>
+            </table>
+                  <h3>Ek İşlem2</h3>
+            <table border="2" cellpading="15" align="center" class="tg" height="400" widht="400">
+                <tr>    
+                <td>A</td><td>B</td><td>C</td><td>D</td>
+                </tr>
+                <tr>
+                <td>E</td><td>F</td><td>G</td><td>H</td>
+                </tr>
+                <tr><td>J</td><td>K</td><td>L</td><td>M</td>
+                </tr>
+                <tr><td>N</td><td>O</td><td>P</td><td>R</td>
+                </tr>
+            </table>
+                  <h3>Ek İşlem3</h3>
+            <table>
+                <tr>    
+                <td>A</td><td>B</td><td>C</td><td>D</td>
+                </tr>
+                <tr>
+                <td>E</td><td>F</td><td>G</td><td>H</td>
+                </tr>
+                <tr><td>J</td><td>K</td><td>L</td><td>M</td>
+                </tr>
+                <tr><td>N</td><td>O</td><td>P</td><td>R</td>
+                </tr>
+            </table>
+        </body>
+
+
+
+
+    
+</html>
